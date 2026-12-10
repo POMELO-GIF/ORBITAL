@@ -28,7 +28,7 @@
 | `*.json` | 基线与 15 星扩容场景的输入／结果快照；`arcs-20261124.json` 为 11-24 历史快照 |
 | `tle_cache/` | 冻结 TLE 缓存 |
 | `backend/` | 问小星 FastAPI 后端（阿里云 FC 部署）；`deploy_fc.py` 从环境变量读密钥 |
-| `frontend/` | 前端源码（Vite + 原生 JS，刘越）；不含 node_modules 与构建产物 |
+| `frontend/` | 前端源码（React 19 + Vite + three.js／satellite.js，刘越）；不含 node_modules 与构建产物 |
 | `docs/` | 提交稿 md、TLE 核实、扩容结果、答辩稿、接口说明、路演视频总稿 |
 | `submission/` | 12-11 初审提交材料 |
 
